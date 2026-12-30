@@ -10,6 +10,8 @@
 **Core rule (do not weaken):**  
 The numbers are arguments. No pool is read. Tags such as `few-lps`, `volume-without-tvl`, `no-turnover`, and `volume-above-tvl` are produced only from the three integers you pass. This is not `wax-defi-loyalty-health-scorecard`.
 
+TVL `10000` and volume `1` is `1` bps. TVL `10001` and volume `1` is `0` bps. The first volume that reaches `1` bps there is `2`. Volume `99` against TVL `100` is `9900` bps and is not labeled above TVL. [ONE-SHORT.md](ONE-SHORT.md).
+
 ---
 
 ## Deep educational documentation
